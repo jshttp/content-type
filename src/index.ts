@@ -163,7 +163,8 @@ export function format(obj: Partial<ContentType>): string {
         throw new TypeError(`Invalid parameter name: ${param}`);
       }
 
-      result += `; ${param}=${parameterValue(parameters[param])}`;
+      result =
+        result + "; " + param + "=" + `${parameterValue(parameters[param])}`;
     }
   }
 
